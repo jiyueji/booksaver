@@ -1,0 +1,52 @@
+README.md
+  h_7681338de3d62c 72-73,134,154
+internal/api/drives.go
+  h_7681338de3d62c 25-32
+internal/api/export.go
+  h_7681338de3d62c 88-98,100-104,137-142
+internal/api/jobs.go
+  h_7681338de3d62c 19-30,38-44
+internal/api/server.go
+  h_7681338de3d62c 80-87
+internal/api/shares.go
+  h_7681338de3d62c 5-10,19,72,92,94,98,100,104,139-140,144-145
+internal/api/stitch.go
+  h_7681338de3d62c 41-42
+internal/api/tg.go
+  h_7681338de3d62c 1-203
+internal/config/config.go
+  h_7681338de3d62c 24-29,45-46
+internal/sharelink/sharelink.go
+  h_7681338de3d62c 1-356
+internal/sharelink/sharelink_test.go
+  h_7681338de3d62c 1-90
+internal/store/drives.go
+  h_7681338de3d62c 15-20,22-24
+internal/store/migrations/0007_tg_channels.sql
+  h_7681338de3d62c 1-15
+internal/store/tg.go
+  h_7681338de3d62c 1-140
+internal/tgsrc/tgsrc.go
+  h_7681338de3d62c 1-303
+internal/tgsrc/tgsrc_test.go
+  h_7681338de3d62c 1-155
+internal/tgsync/tgsync.go
+  h_7681338de3d62c 1-126
+scripts/faketg/main.go
+  h_7681338de3d62c 1-61
+web/src/api/client.ts
+  h_7681338de3d62c 608-654
+web/src/pages/SharesPage.vue
+  h_7681338de3d62c 2,4-15,78-183,201-264,306,484-586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a772bbd8504e1dd47a2fd7fdc6418c2cf49f4a51",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
