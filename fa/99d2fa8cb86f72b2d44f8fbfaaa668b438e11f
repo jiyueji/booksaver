@@ -1,0 +1,56 @@
+README.md
+  h_7681338de3d62c 82-102,106,108,110,127-129,135,144-146
+go.mod
+  h_7681338de3d62c 6-8,11-12
+go.sum
+  h_7681338de3d62c 60-61,84-85
+internal/api/img.go
+  h_7681338de3d62c 1-129
+internal/api/read.go
+  h_7681338de3d62c 1-457
+internal/api/search.go
+  h_7681338de3d62c 33,40,108,115,170
+internal/api/server.go
+  h_7681338de3d62c 21-22,26-39,50-60
+internal/source/legado/rule.go
+  h_7681338de3d62c 177-179,186,229,273,277-289,302-384,420-431,434,436,444,517-525,534,537-539,545-656,816-820,922-932
+internal/source/legado/rule_test.go
+  h_7681338de3d62c 32-34,36-63,106-112,126-151
+internal/source/legado/search.go
+  h_7681338de3d62c 191,195,207-219,270-275
+internal/source/legado/search_test.go
+  h_7681338de3d62c 78
+internal/store/read.go
+  h_7681338de3d62c 1-378
+internal/store/store.go
+  h_7681338de3d62c 167-231
+internal/store/users_test.go
+  h_7681338de3d62c 1-76
+scripts/shot.mjs
+  h_7681338de3d62c 102-116,121,134-140
+web/src/App.vue
+  h_7681338de3d62c 3,8-10,22,32,44,158-163
+web/src/api/client.ts
+  h_7681338de3d62c 90,291-396
+web/src/components/BookCard.vue
+  h_7681338de3d62c 4,17
+web/src/main.ts
+  h_7681338de3d62c 12-13
+web/src/pages/ReaderPage.vue
+  h_7681338de3d62c 1-726
+web/src/pages/SearchPage.vue
+  h_7681338de3d62c 3,9,24-33,213
+web/src/pages/ShelfPage.vue
+  h_7681338de3d62c 1-286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fa99d2fa8cb86f72b2d44f8fbfaaa668b438e11f",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
