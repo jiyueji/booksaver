@@ -1,0 +1,38 @@
+internal/api/search.go
+  h_7681338de3d62c 87-90,134-172,190-193,206-208
+internal/api/server.go
+  h_7681338de3d62c 75-79
+internal/api/shares.go
+  h_7681338de3d62c 1-274
+internal/api/shares_test.go
+  h_7681338de3d62c 1-48
+internal/store/migrations/0006_share_links.sql
+  h_7681338de3d62c 1-17
+internal/store/shares.go
+  h_7681338de3d62c 1-152
+internal/store/shares_test.go
+  h_7681338de3d62c 1-13
+scripts/shot.mjs
+  h_7681338de3d62c 109
+web/src/App.vue
+  h_7681338de3d62c 35
+web/src/api/client.ts
+  h_7681338de3d62c 521-558
+web/src/main.ts
+  h_7681338de3d62c 17
+web/src/pages/SearchPage.vue
+  h_7681338de3d62c 118-121
+web/src/pages/SharesPage.vue
+  h_7681338de3d62c 1-386
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a0ad5da35183417d27775b47dcb2b7b5438c15f3",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
