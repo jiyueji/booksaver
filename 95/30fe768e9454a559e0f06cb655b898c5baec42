@@ -1,0 +1,20 @@
+internal/api/search.go
+  h_7681338de3d62c 30-35
+web/src/api/client.ts
+  h_7681338de3d62c 91-93
+web/src/components/TransferDialog.vue
+  h_7681338de3d62c 14,21-22,24-25,164-168,199-205,207-209,367-372
+web/src/pages/SearchPage.vue
+  h_7681338de3d62c 217-224,242-243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9530fe768e9454a559e0f06cb655b898c5baec42",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
