@@ -1,0 +1,34 @@
+README.md
+  h_7681338de3d62c 132,150
+internal/api/drives.go
+  h_7681338de3d62c 164,166-219,289-302,308-313,316-318,321-323
+internal/api/server.go
+  h_7681338de3d62c 72
+internal/drive/drive_test.go
+  h_7681338de3d62c 99-121
+internal/drive/guard.go
+  h_7681338de3d62c 1-73
+internal/drive/quark.go
+  h_7681338de3d62c 172-214
+scripts/shot.mjs
+  h_7681338de3d62c 100-102,109-110,136,170-236
+web/src/api/client.ts
+  h_7681338de3d62c 518-532,538
+web/src/components/TransferDialog.vue
+  h_7681338de3d62c 1-520
+web/src/pages/DrivesPage.vue
+  h_7681338de3d62c 2,12,14,28-30,38-40,68-77,81-83,86-90,121-161,172-179,189-190,251-252,316-347,396-397,399-404,464-467,611-614,628,635-642,666-727
+web/src/pages/SearchPage.vue
+  h_7681338de3d62c 6,22-23,217,230-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c24f0ae5d5c4032c3002947506d6805f5f17dadc",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
