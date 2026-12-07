@@ -1,0 +1,40 @@
+README.md
+  h_7681338de3d62c 130-131,149
+internal/api/export.go
+  h_7681338de3d62c 96-99,137-143,147-148,242,324-330,364-365,368-384,394-405
+internal/api/jobs.go
+  h_7681338de3d62c 1-140
+internal/api/server.go
+  h_7681338de3d62c 63-64
+internal/api/stitch.go
+  h_7681338de3d62c 1-221
+internal/api/stitch_test.go
+  h_7681338de3d62c 1-36
+internal/store/jobs.go
+  h_7681338de3d62c 126-131
+internal/store/read.go
+  h_7681338de3d62c 265-290
+scripts/shot.mjs
+  h_7681338de3d62c 103-104,157-163
+web/src/App.vue
+  h_7681338de3d62c 33
+web/src/api/client.ts
+  h_7681338de3d62c 390,398-403,411-434,464-473
+web/src/components/ExportDialog.vue
+  h_7681338de3d62c 3,8,69-73,125-137,142-149,305-332
+web/src/main.ts
+  h_7681338de3d62c 15
+web/src/pages/TasksPage.vue
+  h_7681338de3d62c 1-468
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "54b78dc368ac7dbfd46d6b5baa1c40e5f723f0cd",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
