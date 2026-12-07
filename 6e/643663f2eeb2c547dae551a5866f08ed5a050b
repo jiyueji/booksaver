@@ -1,0 +1,50 @@
+README.md
+  h_7681338de3d62c 132,150
+internal/api/drives.go
+  h_7681338de3d62c 1-331
+internal/api/jobs.go
+  h_7681338de3d62c 32-37,71-76,78-82,88-89,92-96
+internal/api/server.go
+  h_7681338de3d62c 66-73
+internal/config/config.go
+  h_7681338de3d62c 21-23,38
+internal/drive/drive.go
+  h_7681338de3d62c 1-148
+internal/drive/drive_test.go
+  h_7681338de3d62c 1-119
+internal/drive/mock.go
+  h_7681338de3d62c 1-96
+internal/drive/quark.go
+  h_7681338de3d62c 1-317
+internal/drive/seal.go
+  h_7681338de3d62c 1-61
+internal/store/drives.go
+  h_7681338de3d62c 1-123
+internal/store/jobs.go
+  h_7681338de3d62c 15-18,140
+internal/store/migrations/0005_drive_meta.sql
+  h_7681338de3d62c 1-6
+scripts/shot.mjs
+  h_7681338de3d62c 105
+web/src/App.vue
+  h_7681338de3d62c 34
+web/src/api/client.ts
+  h_7681338de3d62c 426-430,478-533
+web/src/main.ts
+  h_7681338de3d62c 16
+web/src/pages/DrivesPage.vue
+  h_7681338de3d62c 1-604
+web/src/pages/TasksPage.vue
+  h_7681338de3d62c 175-176,185-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6e643663f2eeb2c547dae551a5866f08ed5a050b",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
