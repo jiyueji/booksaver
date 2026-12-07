@@ -1,0 +1,32 @@
+README.md
+  h_7681338de3d62c 104-105
+internal/api/server.go
+  h_7681338de3d62c 40-41
+internal/api/sourcecheck.go
+  h_7681338de3d62c 1-202
+internal/source/legado/debug.go
+  h_7681338de3d62c 1-114
+internal/source/legado/search.go
+  h_7681338de3d62c 117-118,120-127,130,147,153,176
+internal/store/migrations/0003_rule_check.sql
+  h_7681338de3d62c 1-10
+internal/store/sources.go
+  h_7681338de3d62c 42-46,66,69-70,170-171,184,187-188,200-203,211,216-218,220,253,258-282,356-475
+scripts/shot.mjs
+  h_7681338de3d62c 101,106,112-118
+web/src/api/client.ts
+  h_7681338de3d62c 165-170,179,182-185,246-290
+web/src/pages/SourcesPage.vue
+  h_7681338de3d62c 5-6,14,29,32-38,146-197,240-263,324-328,350-366,380,398-410,423,430-473,576,689,693,697-701,705,709,713,715-942
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "91662b382d9ddab48e0b1a9b029cc20eb5124801",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
