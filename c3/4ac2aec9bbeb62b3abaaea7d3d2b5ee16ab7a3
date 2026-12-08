@@ -1,0 +1,38 @@
+README.md
+  h_7681338de3d62c 1-166
+internal/api/read.go
+  h_7681338de3d62c 14,73,89,178-189,219,227-230,233-247,321-374,376-387,390,398-399,403-411,416-427
+internal/drive/drive.go
+  h_7681338de3d62c 65-72
+internal/drive/drive_test.go
+  h_7681338de3d62c 13-16
+internal/source/legado/prefix_test.go
+  h_7681338de3d62c 1-56
+internal/source/legado/rule.go
+  h_7681338de3d62c 341-353,495-496,504-578
+internal/source/legado/search.go
+  h_7681338de3d62c 16,221-229,231-235,242-243,245,247-252,254-260,262-304,307-320,322,326-331,333,341-348,350-393,395-396
+internal/source/legado/toc_page_test.go
+  h_7681338de3d62c 1-134
+scripts/toccheck/main.go
+  h_7681338de3d62c 1-86
+scripts/tocpages/main.go
+  h_7681338de3d62c 1-120
+web/src/api/client.ts
+  h_7681338de3d62c 323-324,332-335,339,344-345
+web/src/pages/ReaderPage.vue
+  h_7681338de3d62c 29-30,52,107-111,114,122,139,153,283,308,313-317,651-676
+web/src/pages/ShelfPage.vue
+  h_7681338de3d62c 54,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c34ac2aec9bbeb62b3abaaea7d3d2b5ee16ab7a3",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
