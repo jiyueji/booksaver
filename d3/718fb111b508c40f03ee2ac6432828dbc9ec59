@@ -1,0 +1,42 @@
+README.md
+  h_00d1e6c3f4dc14 166,169
+docs/产品文档.md
+  h_00d1e6c3f4dc14 439-441
+docs/技术设计.md
+  h_00d1e6c3f4dc14 430,434-435,443,488-490,493-507,510-521,541-544,546
+go.mod
+  h_00d1e6c3f4dc14 9,18,20,22
+go.sum
+  h_00d1e6c3f4dc14 1-2,9-12,15-18
+internal/source/legado/debug.go
+  h_00d1e6c3f4dc14 79
+internal/source/legado/js.go
+  h_00d1e6c3f4dc14 1-324
+internal/source/legado/js_test.go
+  h_00d1e6c3f4dc14 1-121
+internal/source/legado/model.go
+  h_00d1e6c3f4dc14 24-28,242,244-245
+internal/source/legado/model_test.go
+  h_00d1e6c3f4dc14 52-53
+internal/source/legado/rule.go
+  h_00d1e6c3f4dc14 39-41,57-67,237-318
+internal/source/legado/search.go
+  h_00d1e6c3f4dc14 128,132-144,211,295,384
+internal/store/sources.go
+  h_00d1e6c3f4dc14 319,330,337,340,388-389,398,438,442
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 205
+web/src/pages/SourcesPage.vue
+  h_00d1e6c3f4dc14 26,46-48,65,342-344,990-995
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d3718fb111b508c40f03ee2ac6432828dbc9ec59",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
