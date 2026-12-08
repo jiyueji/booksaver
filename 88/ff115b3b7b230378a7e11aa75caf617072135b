@@ -1,0 +1,20 @@
+.gitignore
+  h_21bdf8ffb9d6a2 10-11
+cmd/booksaver/main.go
+  h_21bdf8ffb9d6a2 1-194
+cmd/booksaver/tg.go
+  h_21bdf8ffb9d6a2 1-271
+cmd/booksaver/user.go
+  h_21bdf8ffb9d6a2 1-299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88ff115b3b7b230378a7e11aa75caf617072135b",
+  "prompts": {},
+  "humans": {
+    "h_21bdf8ffb9d6a2": {
+      "author": "jiyueji <10676894+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
