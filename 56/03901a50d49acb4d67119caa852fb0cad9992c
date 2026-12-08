@@ -1,0 +1,34 @@
+cmd/booksaver/tg.go
+  h_00d1e6c3f4dc14 43-44,138,244-245
+docs/技术设计.md
+  h_00d1e6c3f4dc14 946-960,1116,1388
+internal/api/tg.go
+  h_00d1e6c3f4dc14 145-146,157
+internal/sharelink/sharelink.go
+  h_00d1e6c3f4dc14 176-186
+internal/sharelink/sharelink_test.go
+  h_00d1e6c3f4dc14 75-76
+internal/tgsrc/tgsrc.go
+  h_00d1e6c3f4dc14 76-87,185,221-232,238-239,310-325,327-333,335,354-414
+internal/tgsrc/tgsrc_test.go
+  h_00d1e6c3f4dc14 72-121
+internal/tgsync/tgsync.go
+  h_00d1e6c3f4dc14 41-44,47,49-52,56,67-68,86,96-102,117
+scripts/shot.mjs
+  h_00d1e6c3f4dc14 120,297-303
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 806-809
+web/src/pages/SharesPage.vue
+  h_00d1e6c3f4dc14 224,229-231,346-349,365-373
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5603901a50d49acb4d67119caa852fb0cad9992c",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
