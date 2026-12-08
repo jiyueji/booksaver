@@ -1,0 +1,24 @@
+web/src/components/DirPicker.vue
+  h_00d1e6c3f4dc14 1-509
+README.md
+  h_00d1e6c3f4dc14 192
+web/src/utils/drivePath.ts
+  h_00d1e6c3f4dc14 1-10
+scripts/shot.mjs
+  h_00d1e6c3f4dc14 116,185-199
+web/src/components/TransferDialog.vue
+  h_00d1e6c3f4dc14 2,4,14,225
+web/src/pages/TasksPage.vue
+  h_00d1e6c3f4dc14 5,112-114,119,121,124,128,130-132,323,327,329-334,336,342-344,641-653
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5a6972299d10c6080ace3fdd35b2c2f7445f9fe5",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
