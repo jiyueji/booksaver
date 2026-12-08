@@ -1,0 +1,24 @@
+cmd/booksaver/tg.go
+  h_00d1e6c3f4dc14 169-174
+internal/tgsrc/tgsrc.go
+  h_00d1e6c3f4dc14 41-69,82-85,152-159,161,170-171,187-196,319-327
+internal/tgsrc/tgsrc_test.go
+  h_00d1e6c3f4dc14 5,157-225
+internal/tgsync/friendly_test.go
+  h_00d1e6c3f4dc14 1-80
+internal/tgsync/tgsync.go
+  h_00d1e6c3f4dc14 9,12,123-124,127-135,138-175
+web/src/pages/SharesPage.vue
+  h_00d1e6c3f4dc14 250-258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2b70050c2783f99a3507ea42c576cd0db414df1b",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
