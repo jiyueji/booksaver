@@ -1,0 +1,38 @@
+README.md
+  h_00d1e6c3f4dc14 186-187
+internal/api/drives.go
+  h_00d1e6c3f4dc14 164-242,326-327
+internal/api/export.go
+  h_00d1e6c3f4dc14 47-56,97-141
+internal/api/read.go
+  h_00d1e6c3f4dc14 190-267
+internal/api/server.go
+  h_00d1e6c3f4dc14 82,94
+internal/drive/dirs_test.go
+  h_00d1e6c3f4dc14 1-197
+internal/drive/drive.go
+  h_00d1e6c3f4dc14 43-48,55,59-61,106
+internal/drive/mock.go
+  h_00d1e6c3f4dc14 99-128
+internal/drive/quark.go
+  h_00d1e6c3f4dc14 324-365,370-371,374-396,399-400,402,406,415-424
+scripts/shot.mjs
+  h_00d1e6c3f4dc14 99-107,143,206,212-226,288-293
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 506-519,607-620
+web/src/components/TransferDialog.vue
+  h_00d1e6c3f4dc14 2,7,11,33-42,136,162-225,288-327,370,486-561
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 7,95-113,116,124-151,368-373,377-403,685-722
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4c64c64e1095351ffe4fceff1676a4f7372385a5",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
