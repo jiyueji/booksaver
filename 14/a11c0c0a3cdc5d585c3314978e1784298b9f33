@@ -1,0 +1,14 @@
+web/src/components/TransferDialog.vue
+  h_00d1e6c3f4dc14 183-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "14a11c0c0a3cdc5d585c3314978e1784298b9f33",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
