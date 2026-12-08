@@ -1,0 +1,14 @@
+.github/workflows/ci.yml
+  h_21bdf8ffb9d6a2 13-15,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b6a1bb1864a7240b01ec7d55b7e9122ea007b428",
+  "prompts": {},
+  "humans": {
+    "h_21bdf8ffb9d6a2": {
+      "author": "jiyueji <10676894+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
