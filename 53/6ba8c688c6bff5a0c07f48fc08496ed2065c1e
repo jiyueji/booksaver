@@ -1,0 +1,36 @@
+README.md
+  h_00d1e6c3f4dc14 188-189
+internal/api/export.go
+  h_00d1e6c3f4dc14 157,207-211,215,217,257,259,261,278-297
+internal/api/jobs.go
+  h_00d1e6c3f4dc14 41-48,126,130,132
+internal/api/read.go
+  h_00d1e6c3f4dc14 215-217,220-226,638-643
+internal/api/upload.go
+  h_00d1e6c3f4dc14 93-95
+internal/store/read.go
+  h_00d1e6c3f4dc14 306-324
+scripts/shot.mjs
+  h_00d1e6c3f4dc14 107-110,208,211-212,216,219,221,223-224,226
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 459,488-489,549-550
+web/src/components/DownloadDialog.vue
+  h_00d1e6c3f4dc14 45-47
+web/src/components/TransferDialog.vue
+  h_00d1e6c3f4dc14 25-27,36,54-71,198-201,221-223,239-246,323,326-340,343-346,348-396,398,525-526,538-539,544,562-587,590-615,620-621,627,630-655,660,662-663,666-667,670-686,689-698,700-711,715-728,730,733-735,737,740-749,751,753-765,769-770,773-781,785-856
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 186
+web/src/pages/TasksPage.vue
+  h_00d1e6c3f4dc14 104,112,137,260-267,283,324,327,489-518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "536ba8c688c6bff5a0c07f48fc08496ed2065c1e",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
