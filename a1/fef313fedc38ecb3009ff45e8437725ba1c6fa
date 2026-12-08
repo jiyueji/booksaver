@@ -1,0 +1,28 @@
+README.md
+  h_00d1e6c3f4dc14 186-188,191
+internal/api/drives.go
+  h_00d1e6c3f4dc14 401-409,411
+internal/api/jobs.go
+  h_00d1e6c3f4dc14 117-121,182-253
+internal/api/server.go
+  h_00d1e6c3f4dc14 89
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 549-553
+web/src/components/DownloadDialog.vue
+  h_00d1e6c3f4dc14 46
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 2,8-16,174-175,179-223,240-241,377-382
+web/src/pages/TasksPage.vue
+  h_00d1e6c3f4dc14 10,88-89,92-93,95-97,100,234,297,302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a1fef313fedc38ecb3009ff45e8437725ba1c6fa",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
