@@ -1,0 +1,18 @@
+internal/drive/drive.go
+  h_00d1e6c3f4dc14 41-44
+internal/drive/quark.go
+  h_00d1e6c3f4dc14 95,98-106,137-140,206,253-254,259-262
+internal/drive/save_token_test.go
+  h_00d1e6c3f4dc14 1-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "849818c516e9ad9c468951a9740f2047a71ae847",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
