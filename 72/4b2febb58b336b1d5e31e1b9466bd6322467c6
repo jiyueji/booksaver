@@ -1,0 +1,22 @@
+README.md
+  h_00d1e6c3f4dc14 186-187
+scripts/shot.mjs
+  h_00d1e6c3f4dc14 99-102,146,291-319
+web/src/components/BookCard.vue
+  h_00d1e6c3f4dc14 139,141
+web/src/components/DownloadDialog.vue
+  h_00d1e6c3f4dc14 1-172
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 6,96-136,174,194-200,205,308,343-355,450-457,479-485,572-633
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "724b2febb58b336b1d5e31e1b9466bd6322467c6",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
