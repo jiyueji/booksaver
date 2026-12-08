@@ -1,0 +1,42 @@
+README.md
+  h_00d1e6c3f4dc14 94
+docs/技术设计.md
+  h_00d1e6c3f4dc14 1183,1193-1220
+internal/api/export.go
+  h_00d1e6c3f4dc14 252
+internal/api/read.go
+  h_00d1e6c3f4dc14 116,321
+internal/api/search.go
+  h_00d1e6c3f4dc14 146
+internal/api/server.go
+  h_00d1e6c3f4dc14 14-15,25-27,31,33-36,39-41,52-57
+internal/api/sourcecheck.go
+  h_00d1e6c3f4dc14 72,187
+internal/api/sources.go
+  h_00d1e6c3f4dc14 55,118,142,148-150,166-176,305
+internal/api/ssrf_test.go
+  h_00d1e6c3f4dc14 1-55
+internal/api/stitch.go
+  h_00d1e6c3f4dc14 114,199
+internal/config/config.go
+  h_00d1e6c3f4dc14 34-37,44-56
+internal/netguard/netguard.go
+  h_00d1e6c3f4dc14 1-116
+internal/netguard/netguard_test.go
+  h_00d1e6c3f4dc14 1-133
+internal/probe/probe.go
+  h_00d1e6c3f4dc14 14-15,48-49,60-67,71-72
+internal/source/legado/search.go
+  h_00d1e6c3f4dc14 20,33,37-38,40-45,53-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ab6915dc3cc56f36394f26e3a30925649a2dacb0",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
