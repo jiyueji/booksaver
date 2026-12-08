@@ -1,0 +1,20 @@
+README.md
+  h_21bdf8ffb9d6a2 5,32-35,39,42-48,50-51,53-54,59-69,124-131
+docs/UI设计规范.md
+  h_21bdf8ffb9d6a2 1-248
+docs/产品文档.md
+  h_21bdf8ffb9d6a2 1-480
+docs/技术设计.md
+  h_21bdf8ffb9d6a2 1-1249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3306213e0a46733502a4436dd703d9a0c1e60935",
+  "prompts": {},
+  "humans": {
+    "h_21bdf8ffb9d6a2": {
+      "author": "jiyueji <10676894+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
