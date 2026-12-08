@@ -1,0 +1,22 @@
+README.md
+  h_00d1e6c3f4dc14 192
+internal/api/drives.go
+  h_00d1e6c3f4dc14 381-387,424-477
+internal/api/jobs.go
+  h_00d1e6c3f4dc14 287,293-294
+internal/api/upload.go
+  h_00d1e6c3f4dc14 75,84,172-175
+internal/drive/quark_upload.go
+  h_00d1e6c3f4dc14 86,89-97,211-216,272-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "56bfe6333da7f185443ffbc4a7c956d392e912d4",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
