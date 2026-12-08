@@ -1,0 +1,32 @@
+docs/技术设计.md
+  h_00d1e6c3f4dc14 962-997,1153
+internal/api/search.go
+  h_00d1e6c3f4dc14 20-22,127-131,142-145,149,153,186-188,193-214,220-222,224-234,238-240,253-256,258-262,266-273,371,375,379-382
+internal/api/server.go
+  h_00d1e6c3f4dc14 28-30,40,128-129
+internal/api/tg.go
+  h_00d1e6c3f4dc14 15,194-381
+internal/sharelink/sharelink.go
+  h_00d1e6c3f4dc14 187-193
+internal/sharelink/sharelink_test.go
+  h_00d1e6c3f4dc14 77
+internal/tgsrc/search.go
+  h_00d1e6c3f4dc14 1-130
+internal/tgsrc/search_test.go
+  h_00d1e6c3f4dc14 1-105
+internal/tgsync/tgsync.go
+  h_00d1e6c3f4dc14 108-156
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 54-55,57,480-483,860-865
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "17eedd50efcd153be09a13d5fb426bb824196db7",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
