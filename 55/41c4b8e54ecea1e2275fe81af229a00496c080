@@ -1,0 +1,18 @@
+scripts/shot.mjs
+  h_00d1e6c3f4dc14 102,140,241-251,253
+web/src/App.vue
+  h_00d1e6c3f4dc14 3,48-56
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 2,214-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5541c4b8e54ecea1e2275fe81af229a00496c080",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
