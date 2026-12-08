@@ -1,0 +1,16 @@
+web/package.json
+  h_00d1e6c3f4dc14 8
+web/scripts/keep-dist.mjs
+  h_00d1e6c3f4dc14 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0eb71ad375bec2e26993400aba0f18803d9daed1",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
