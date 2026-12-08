@@ -1,0 +1,20 @@
+internal/api/jobs.go
+  h_00d1e6c3f4dc14 107-112,116-128,264-316,318
+internal/api/upload.go
+  h_00d1e6c3f4dc14 96,99
+internal/store/jobs.go
+  h_00d1e6c3f4dc14 49-53
+web/src/pages/TasksPage.vue
+  h_00d1e6c3f4dc14 60-61,98,146-148,156-171,192-203,267,305-310,335,340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "997de4992dd348302803ad6c1104c7b00b845e76",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
