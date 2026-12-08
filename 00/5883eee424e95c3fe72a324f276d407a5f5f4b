@@ -1,0 +1,26 @@
+internal/api/search.go
+  h_00d1e6c3f4dc14 12,37-39,68-81,98-107,111-124,126-130,141-142,171-174,191-192,196-199,241-258,274-275,341
+internal/store/migrations/0008_share_origin.sql
+  h_00d1e6c3f4dc14 1-6
+internal/store/shares.go
+  h_00d1e6c3f4dc14 24-26,30-35,49-50,56,69-73,97,117,151
+internal/tgsync/tgsync.go
+  h_00d1e6c3f4dc14 70
+scripts/shot.mjs
+  h_00d1e6c3f4dc14 100-101,139,240-247
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 94-95
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 2,25-92,129-130,190,280-295,297-299,305-310,312,522-581,586-587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "005883eee424e95c3fe72a324f276d407a5f5f4b",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
