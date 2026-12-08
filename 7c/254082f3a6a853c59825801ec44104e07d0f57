@@ -1,0 +1,44 @@
+README.md
+  h_00d1e6c3f4dc14 89,104-116,149,151-152,178-179,200,202
+cmd/booksaver/invite.go
+  h_00d1e6c3f4dc14 1-163
+cmd/booksaver/main.go
+  h_00d1e6c3f4dc14 18,20-21,59-60,62,109-110,117-120,163-193
+docs/技术设计.md
+  h_00d1e6c3f4dc14 984-1014,1068-1072
+internal/api/invites.go
+  h_00d1e6c3f4dc14 1-193
+internal/api/server.go
+  h_00d1e6c3f4dc14 47-51
+internal/config/config.go
+  h_00d1e6c3f4dc14 9,31-33,51,81-95
+internal/config/config_test.go
+  h_00d1e6c3f4dc14 1-53
+internal/sched/sched.go
+  h_00d1e6c3f4dc14 1-54
+internal/sched/sched_test.go
+  h_00d1e6c3f4dc14 1-70
+internal/store/invites.go
+  h_00d1e6c3f4dc14 1-219
+internal/store/invites_test.go
+  h_00d1e6c3f4dc14 1-187
+internal/store/store.go
+  h_00d1e6c3f4dc14 23-34,166-168
+web/src/App.vue
+  h_00d1e6c3f4dc14 6,13-18,29
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 84-123
+web/src/pages/LoginPage.vue
+  h_00d1e6c3f4dc14 2,5-14,19,22-50,57-62,67-70,76-80,94-95,104-113,119,123-133,234,236-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7c254082f3a6a853c59825801ec44104e07d0f57",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
