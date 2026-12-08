@@ -1,0 +1,14 @@
+scripts/run-local.ps1
+  h_7681338de3d62c 1-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6b7aaea41ac060241c8db2d6e666c7eb957f52ee",
+  "prompts": {},
+  "humans": {
+    "h_7681338de3d62c": {
+      "author": "几月几 <10676894+jiyueji@user.noreply.gitee.com>"
+    }
+  }
+}
