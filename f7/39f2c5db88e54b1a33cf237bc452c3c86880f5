@@ -1,0 +1,16 @@
+internal/drive/quark_upload.go
+  h_00d1e6c3f4dc14 245,303,308-345
+web/src/pages/TasksPage.vue
+  h_00d1e6c3f4dc14 204-215,317-318,599-608
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f739f2c5db88e54b1a33cf237bc452c3c86880f5",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
