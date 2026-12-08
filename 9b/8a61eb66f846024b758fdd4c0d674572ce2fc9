@@ -1,0 +1,14 @@
+internal/probe/probe_test.go
+  h_00d1e6c3f4dc14 1-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9b8a61eb66f846024b758fdd4c0d674572ce2fc9",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
