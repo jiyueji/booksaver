@@ -1,0 +1,24 @@
+internal/api/read.go
+  h_00d1e6c3f4dc14 329-339
+internal/source/legado/js.go
+  h_00d1e6c3f4dc14 284-289
+internal/source/legado/js_test.go
+  h_00d1e6c3f4dc14 81-95
+internal/source/legado/rule.go
+  h_00d1e6c3f4dc14 364-421,427-430
+internal/source/legado/rule_test.go
+  h_00d1e6c3f4dc14 93-125
+internal/source/legado/util.go
+  h_00d1e6c3f4dc14 43,48-87,138-141,156,158-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e973b95852d42185cb188f2cc90745cc331e5801",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
