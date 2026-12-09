@@ -1,0 +1,58 @@
+Dockerfile
+  h_00d1e6c3f4dc14 13
+README.md
+  h_00d1e6c3f4dc14 19
+docker-compose.yml
+  h_00d1e6c3f4dc14 26-28
+internal/api/export.go
+  h_00d1e6c3f4dc14 106-109
+internal/api/img.go
+  h_00d1e6c3f4dc14 29-42,130-132,145-146
+internal/api/invites.go
+  h_00d1e6c3f4dc14 62-67,105
+internal/api/jobs.go
+  h_00d1e6c3f4dc14 227-230,255-257
+internal/api/limit.go
+  h_00d1e6c3f4dc14 1-78
+internal/api/server.go
+  h_00d1e6c3f4dc14 32-34,45-47,205,214-221,236,239-240,245,280-285,288-289,293-295
+internal/auth/jwt.go
+  h_00d1e6c3f4dc14 16-17,35-36,39-40,43,49
+internal/auth/jwt_test.go
+  h_00d1e6c3f4dc14 8,26,36
+internal/export/epub.go
+  h_00d1e6c3f4dc14 16,18-24
+internal/store/migrations/0009_token_ver.sql
+  h_00d1e6c3f4dc14 1-4
+internal/store/read.go
+  h_00d1e6c3f4dc14 344-348,378-383
+internal/store/read_test.go
+  h_00d1e6c3f4dc14 1-123
+internal/store/store.go
+  h_00d1e6c3f4dc14 45-47,180,187,197,230-233,237,239-240,256,278-280,284-290,299-301,340
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 74-87,309,421,673
+web/src/lib/bookStore.ts
+  h_00d1e6c3f4dc14 35-62
+web/src/pages/BookPage.vue
+  h_00d1e6c3f4dc14 221
+web/src/pages/ReaderPage.vue
+  h_00d1e6c3f4dc14 9,13,54-57,142-146,152,177-183,241,245,253-262,282-283,355-357,533-540,876-882,886-898
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 11,309-311,359-367,376-382,468,478-479,486,491,497,525
+web/src/pages/SourcesPage.vue
+  h_00d1e6c3f4dc14 172-176
+web/src/pages/TasksPage.vue
+  h_00d1e6c3f4dc14 335-340,616-622
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0e1dcd1d10cc89f8f8fbdc228dc54f4af6fcfabe",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
