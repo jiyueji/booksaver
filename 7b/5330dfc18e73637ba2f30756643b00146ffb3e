@@ -1,0 +1,18 @@
+web/src/components/BookCard.vue
+  h_00d1e6c3f4dc14 5,14-15,49-50,52-57,174-181
+web/src/pages/DrivesPage.vue
+  h_00d1e6c3f4dc14 7,148-164,167-168,172-175,217-219
+web/src/utils/shareLink.ts
+  h_00d1e6c3f4dc14 37-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7b5330dfc18e73637ba2f30756643b00146ffb3e",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
