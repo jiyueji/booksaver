@@ -1,0 +1,24 @@
+web/src/components/BookCard.vue
+  h_00d1e6c3f4dc14 2,5,7,11-13,46-50,144-165
+web/src/components/TransferDialog.vue
+  h_00d1e6c3f4dc14 62-79,96-101,109,111-112,269-271,274-277,461-470
+web/src/pages/DrivesPage.vue
+  h_00d1e6c3f4dc14 7,196,267,295,297,340
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 457
+web/src/pages/TasksPage.vue
+  h_00d1e6c3f4dc14 16,331,383,403
+web/src/utils/shareLink.ts
+  h_00d1e6c3f4dc14 34-50,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9d0a1c49cd7c97be98c7f64895b0120458e31dbb",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
