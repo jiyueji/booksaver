@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 先看 README 与快速开始
+    url: https://github.com/jiyueji/booksaver#readme
+    about: 安装、启动、配置项、常见问题都在里面，很多问题看一眼就能解决
+  - name: 安全漏洞
+    url: https://github.com/jiyueji/booksaver/security/policy
+    about: 请不要用公开 Issue 报漏洞，按 SECURITY.md 私密上报

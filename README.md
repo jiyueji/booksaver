@@ -276,6 +276,12 @@ Windows 上有现成脚本：`scripts/run-local.ps1 -Build` 一键编前端 + �
 
 ---
 
+## 参与贡献
+
+想改代码先看 [CONTRIBUTING.md](CONTRIBUTING.md)，里面写了环境、自查命令和提交信息格式。发现漏洞请按 [SECURITY.md](SECURITY.md) 私密上报，不要开公开 Issue。每个版本改了什么记在 [CHANGELOG.md](CHANGELOG.md)。
+
+---
+
 ## 免责声明
 
 本项目仅用于学习和技术研究。书源、网盘分享、电报频道里的内容均来自第三方，版权归各自作者所有，请支持正版。使用者需自行承担因使用本项目产生的任何责任。

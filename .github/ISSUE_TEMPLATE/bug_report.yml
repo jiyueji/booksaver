@@ -1,0 +1,75 @@
+name: Bug 反馈
+description: 哪里坏了、怎么复现。请尽量填全，省得来回问。
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        报之前先确认：已经升级到最新 Release（旧版本不再单独修）。
+        如果涉及漏洞，请不要用这个模板，走 SECURITY.md 里的私密上报。
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 实际看到的现象，越具体越好。有报错就把弹窗里的原文贴上来。
+      placeholder: 点「转存网盘」后弹窗一直转圈，控制台报 500 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expect
+    attributes:
+      label: 你期望是什么
+      placeholder: 应该弹出网盘目录选择，选完开始转存
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 搜索「读懂红楼」
+        2. 点「转存网盘」
+        3. 选百度网盘账号
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: 运行 `booksaver version` 或看设置页底部
+      placeholder: v0.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: 怎么装的
+      options:
+        - Docker
+        - Windows 单文件 exe
+        - Linux / macOS 单文件
+        - 源码自己编
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 环境
+      description: 系统版本、浏览器、是否走了代理
+      placeholder: Windows 11 / Chrome 158 / 未挂代理
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志
+      description: 服务端启动日志末尾几十行，或浏览器 Network 里失败那条请求的响应
+      render: text
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已经搜索过现有 Issue，没有重复
+          required: true
+        - label: 这不是安全问题（安全问题走 SECURITY.md）
+          required: true
