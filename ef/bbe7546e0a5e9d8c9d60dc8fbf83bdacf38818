@@ -1,0 +1,24 @@
+.github/ISSUE_TEMPLATE/bug_report.yml
+  h_00d1e6c3f4dc14 1-75
+.github/ISSUE_TEMPLATE/config.yml
+  h_00d1e6c3f4dc14 1-8
+CHANGELOG.md
+  h_00d1e6c3f4dc14 1-36
+CONTRIBUTING.md
+  h_00d1e6c3f4dc14 1-74
+README.md
+  h_00d1e6c3f4dc14 279-284
+SECURITY.md
+  h_00d1e6c3f4dc14 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "efbbe7546e0a5e9d8c9d60dc8fbf83bdacf38818",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
