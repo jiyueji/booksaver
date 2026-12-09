@@ -1,0 +1,20 @@
+README.md
+  h_00d1e6c3f4dc14 59-81
+scripts/install-autostart.ps1
+  h_00d1e6c3f4dc14 1-59
+scripts/run-local.ps1
+  h_00d1e6c3f4dc14 2-6,8,14-16,20-22,24-29,32-34,38-69,85-86,91-96,101,104,106-118,120,122-124
+scripts/stop-local.ps1
+  h_00d1e6c3f4dc14 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b830074531f6b9f1de7eb24af902df23b8f69142",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
