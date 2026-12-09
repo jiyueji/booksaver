@@ -1,0 +1,22 @@
+.github/workflows/release.yml
+  h_00d1e6c3f4dc14 104-107,133-137,142-149
+Dockerfile
+  h_00d1e6c3f4dc14 23-25,31
+README.md
+  h_00d1e6c3f4dc14 1-287
+docker-compose.yml
+  h_00d1e6c3f4dc14 1-8,11-16,20,24-28,31,33-42
+docs/快速开始.txt
+  h_00d1e6c3f4dc14 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "caffa486fcb090453a98c346ca37bdee16b3407a",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
