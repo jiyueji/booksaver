@@ -1,0 +1,14 @@
+.github/workflows/release.yml
+  h_00d1e6c3f4dc14 102,104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "890e58e5f2f4d8f65a65ea93c3f8e47efba59210",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
