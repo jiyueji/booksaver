@@ -1,0 +1,14 @@
+docs/技术设计.md
+  h_00d1e6c3f4dc14 542
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1161b84c9e5db9d17c9c286ea7b7347662824d01",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
