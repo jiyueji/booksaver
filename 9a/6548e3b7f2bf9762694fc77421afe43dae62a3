@@ -1,0 +1,28 @@
+README.md
+  h_00d1e6c3f4dc14 80-81
+web/src/App.vue
+  h_00d1e6c3f4dc14 2,6,26-35,76-77
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 1-2,47-57,59-67,69-85
+web/src/components/AppToast.vue
+  h_00d1e6c3f4dc14 1-120
+web/src/lib/toast.ts
+  h_00d1e6c3f4dc14 1-59
+web/src/main.ts
+  h_00d1e6c3f4dc14 7-19
+web/src/pages/DrivesPage.vue
+  h_00d1e6c3f4dc14 7,109,113-114
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 8,247,320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9a6548e3b7f2bf9762694fc77421afe43dae62a3",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
