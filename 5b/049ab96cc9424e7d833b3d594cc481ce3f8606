@@ -1,0 +1,60 @@
+internal/api/shares.go
+  h_00d1e6c3f4dc14 188-189,194,200,203-253
+internal/api/img.go
+  h_00d1e6c3f4dc14 19-20,40-55,57-63
+web/src/App.vue
+  h_00d1e6c3f4dc14 44
+internal/store/shares.go
+  h_00d1e6c3f4dc14 10,87,91-93,104,112-113,117-119,125,132-161,175-196
+internal/api/gc.go
+  h_00d1e6c3f4dc14 1-107
+web/src/pages/TasksPage.vue
+  h_00d1e6c3f4dc14 77-87,93,139-143,381-382
+internal/export/epub.go
+  h_00d1e6c3f4dc14 64,68-69,75,85-99,157-206
+web/src/pages/SourcesPage.vue
+  h_00d1e6c3f4dc14 45,47-50,54-61,351-354,407
+internal/export/export.go
+  h_00d1e6c3f4dc14 95-96
+internal/api/read.go
+  h_00d1e6c3f4dc14 49-52,123-130,136-141,146-151,300-319
+internal/api/users.go
+  h_00d1e6c3f4dc14 1-112
+internal/api/server.go
+  h_00d1e6c3f4dc14 32,50-53,109-115
+web/src/pages/ReaderPage.vue
+  h_00d1e6c3f4dc14 31-32,116-120,137-142,313-319,331-335,661-667
+web/src/pages/ShelfPage.vue
+  h_00d1e6c3f4dc14 15-41,68-69,115-133,164,333-370
+web/src/components/HealthBar.vue
+  h_00d1e6c3f4dc14 2,10-18,39
+web/src/main.ts
+  h_00d1e6c3f4dc14 18
+web/src/components/DownloadDialog.vue
+  h_00d1e6c3f4dc14 21,46
+internal/api/search.go
+  h_00d1e6c3f4dc14 113
+web/src/pages/SettingsPage.vue
+  h_00d1e6c3f4dc14 1-536
+web/src/pages/DrivesPage.vue
+  h_00d1e6c3f4dc14 2,5-6,34-35,38,60-63,195,236,307-315,319
+web/src/pages/SharesPage.vue
+  h_00d1e6c3f4dc14 13,27,32,42-134,290,309,399-403,409-423,430-467,470-475,757-836
+scripts/shot.mjs
+  h_00d1e6c3f4dc14 120-124,296-326
+internal/store/store.go
+  h_00d1e6c3f4dc14 253-313
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 124-153,389-390,697,701-710,753-756
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5b049ab96cc9424e7d833b3d594cc481ce3f8606",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
