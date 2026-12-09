@@ -1,0 +1,90 @@
+.github/workflows/release.yml
+  h_00d1e6c3f4dc14 1-132
+README.md
+  h_00d1e6c3f4dc14 104-134,151-155,256-265,281,283-284
+docs/技术设计.md
+  h_00d1e6c3f4dc14 1120-1176,1185-1186,1189
+internal/api/drives.go
+  h_00d1e6c3f4dc14 68,304-306
+internal/api/export.go
+  h_00d1e6c3f4dc14 62-64
+internal/api/quota.go
+  h_00d1e6c3f4dc14 1-80
+internal/api/search.go
+  h_00d1e6c3f4dc14 11,229-233,422-436
+internal/api/server.go
+  h_00d1e6c3f4dc14 8,72-73,158-160,231-235,238,246-278,354-363
+internal/api/shares.go
+  h_00d1e6c3f4dc14 92,94,129
+internal/api/users.go
+  h_00d1e6c3f4dc14 27-28,31-37
+internal/auth/jwt.go
+  h_00d1e6c3f4dc14 16-17,23-32,34-42,47,64-87
+internal/config/config.go
+  h_00d1e6c3f4dc14 4-6,8,11,43-47,50-78,95-96,99-108,135-148
+internal/drive/baidu.go
+  h_00d1e6c3f4dc14 1-464
+internal/drive/baidu_test.go
+  h_00d1e6c3f4dc14 1-160
+internal/drive/drive.go
+  h_00d1e6c3f4dc14 128-137,141-156
+internal/drive/pan115.go
+  h_00d1e6c3f4dc14 1-422
+internal/drive/pan115_test.go
+  h_00d1e6c3f4dc14 1-137
+internal/source/legado/order.go
+  h_00d1e6c3f4dc14 1-183
+internal/source/legado/order_test.go
+  h_00d1e6c3f4dc14 1-48
+internal/source/legado/search.go
+  h_00d1e6c3f4dc14 345
+internal/store/jobs.go
+  h_00d1e6c3f4dc14 161-171
+internal/tgsrc/attach_test.go
+  h_00d1e6c3f4dc14 1-96
+internal/tgsrc/tgsrc.go
+  h_00d1e6c3f4dc14 82-90,196-197,249-264,360-373,425-461
+web/index.html
+  h_00d1e6c3f4dc14 7-12
+web/public/icon.svg
+  h_00d1e6c3f4dc14 1-6
+web/public/manifest.webmanifest
+  h_00d1e6c3f4dc14 1-19
+web/public/sw.js
+  h_00d1e6c3f4dc14 1-65
+web/src/App.vue
+  h_00d1e6c3f4dc14 7,21-24,30
+web/src/api/client.ts
+  h_00d1e6c3f4dc14 11,16,28-73,89,122-123,125-128,162-172,226-227,231-233
+web/src/lib/bookAlts.ts
+  h_00d1e6c3f4dc14 1-57
+web/src/lib/bookStore.ts
+  h_00d1e6c3f4dc14 1-51
+web/src/main.ts
+  h_00d1e6c3f4dc14 25,44-53
+web/src/pages/BookPage.vue
+  h_00d1e6c3f4dc14 1-405
+web/src/pages/DrivesPage.vue
+  h_00d1e6c3f4dc14 30-45,402-403,413,417,419,422,424-425,428,434
+web/src/pages/LoginPage.vue
+  h_00d1e6c3f4dc14 11,65
+web/src/pages/ReaderPage.vue
+  h_00d1e6c3f4dc14 14-15,20-21,23-24,33-35,112,116-117,129-139,161,182-222,259,264,396-401,408-413,697-704
+web/src/pages/SearchPage.vue
+  h_00d1e6c3f4dc14 9-11,180-184,309-314,544-552,556-558
+web/src/pages/SettingsPage.vue
+  h_00d1e6c3f4dc14 95-107,114,281-284
+web/src/utils/shareLink.ts
+  h_00d1e6c3f4dc14 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3d1edf5f085d466ba7c75d2c4fb973db24519ff3",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
