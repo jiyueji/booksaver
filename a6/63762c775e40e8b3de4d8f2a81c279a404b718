@@ -1,0 +1,14 @@
+docs/快速开始.txt
+  h_00d1e6c3f4dc14 69-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a663762c775e40e8b3de4d8f2a81c279a404b718",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
