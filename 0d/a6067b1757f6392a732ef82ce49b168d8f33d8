@@ -1,0 +1,18 @@
+internal/api/export.go
+  h_00d1e6c3f4dc14 256-257,261-266,429-435
+internal/api/server.go
+  h_00d1e6c3f4dc14 161,353-364
+scripts/smoke.mjs
+  h_00d1e6c3f4dc14 1-732
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0da6067b1757f6392a732ef82ce49b168d8f33d8",
+  "prompts": {},
+  "humans": {
+    "h_00d1e6c3f4dc14": {
+      "author": "jiyueji <51226702+jiyueji@users.noreply.github.com>"
+    }
+  }
+}
